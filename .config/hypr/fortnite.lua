@@ -2,10 +2,10 @@ local main_mod = "SUPER"
 
 local projects = {
     [1] = {
-        ["name"] = "Fermium",
+        ["name"] = "Thulium",
         ["build"] = "any",
-        ["client"] = "Z:/home/yes/Projects/Fermium/bin/FermiumClient.dll",
-        ["server"] = "Z:/home/yes/Projects/Fermium/bin/FermiumServer.dll",
+        ["client"] = "Z:/home/yes/Projects/Thulium/bin/ThuliumClient.dll",
+        ["server"] = "Z:/home/yes/Projects/Thulium/bin/ThuliumServer.dll",
     },
     [2] = {
         ["name"] = "HeistedServer",
@@ -27,10 +27,10 @@ local projects = {
         ["server"] = "Z:/home/yes/Projects/MegaFnServer/bin/MegaServer.dll",
     },
     [5] = {
-        ["name"] = "Thulium",
+        ["name"] = "Fermium",
         ["build"] = "any",
-        ["client"] = "Z:/home/yes/Projects/Thulium/bin/ThuliumClient.dll",
-        ["server"] = "Z:/home/yes/Projects/Thulium/bin/ThuliumServer.dll",
+        ["client"] = "Z:/home/yes/Projects/Fermium/bin/FermiumClient.dll",
+        ["server"] = "Z:/home/yes/Projects/Fermium/bin/FermiumServer.dll",
     },
 }
 local current_project_idx = 1
@@ -65,7 +65,7 @@ local function launch_no_project(client)
     end
 
     extra = ""
-    wait_time = 0
+    wait_time = "0"
 
     current_tool = tools[current_tool_idx]
     tool_dll_path = current_tool["path"]
